@@ -1,0 +1,35 @@
+{
+  "name": "dokploy-mcp",
+  "version": "1.0.0",
+  "description": "Complete MCP server for Dokploy - the open source deployment platform",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": {
+    "dokploy-mcp": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@effect/platform": "^0.82.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "effect": "^3.14.0"
+  },
+  "keywords": [
+    "dokploy",
+    "mcp",
+    "model-context-protocol",
+    "deployment",
+    "docker",
+    "traefik"
+  ],
+  "license": "MIT"
+}
